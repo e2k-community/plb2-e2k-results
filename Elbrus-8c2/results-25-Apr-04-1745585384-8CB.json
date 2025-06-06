@@ -71,8 +71,8 @@
           9.213191
         ],
         "average": 9.213383,
-        "variance": 0,
-        "standard_deviation": 0
+        "variance": 0.0000011,
+        "standard_deviation": 0.00105
       }
     ]
   },
