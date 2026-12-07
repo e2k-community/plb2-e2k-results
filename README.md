@@ -11,6 +11,7 @@ each. The 2025 Elbrus results (Elbrus-2c3 and Elbrus-8c2) are in the
 * `LoongArch-3A6000/`: Loongson-3A6000 (LoongArch64, 2500 MHz), CollabOS 2.
 * `x86-64/`: AMD Ryzen 5 PRO 5650G (Zen 3), CollabOS 2.
 * `common-graphs/`: the three architectures on one graph, per test.
+* `images/`: other pictures used in the article.
 
 In each platform directory:
 
