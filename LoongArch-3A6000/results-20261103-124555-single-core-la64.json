@@ -1,0 +1,686 @@
+[
+  {
+    "language": "c-clang-21",
+    "tests": [
+      {
+        "test_name": "matmul",
+        "elapsed_times": [
+          1.693978,
+          1.676516,
+          1.679326,
+          1.66859,
+          1.683092
+        ],
+        "average": 1.6803,
+        "variance": 0.000087,
+        "standard_deviation": 0.009318
+      },
+      {
+        "test_name": "bedcov",
+        "elapsed_times": [
+          1.149382,
+          1.14151,
+          1.146433,
+          1.137175,
+          1.14779
+        ],
+        "average": 1.144458,
+        "variance": 0.000025,
+        "standard_deviation": 0.005024
+      },
+      {
+        "test_name": "nqueen",
+        "elapsed_times": [
+          3.560149,
+          3.559187,
+          3.558536,
+          3.564726,
+          3.559433
+        ],
+        "average": 3.560406,
+        "variance": 0.000006,
+        "standard_deviation": 0.002483
+      },
+      {
+        "test_name": "sudoku",
+        "elapsed_times": [
+          2.385019,
+          2.384977,
+          2.38488,
+          2.385552,
+          2.384846
+        ],
+        "average": 2.385055,
+        "variance": 0,
+        "standard_deviation": 0.000287
+      }
+    ]
+  },
+  {
+    "language": "c-gcc-14",
+    "tests": [
+      {
+        "test_name": "matmul",
+        "elapsed_times": [
+          2.163857,
+          2.17432,
+          2.16187,
+          2.16156,
+          2.151931
+        ],
+        "average": 2.162708,
+        "variance": 0.000064,
+        "standard_deviation": 0.007974
+      },
+      {
+        "test_name": "bedcov",
+        "elapsed_times": [
+          1.098008,
+          1.09371,
+          1.082066,
+          1.093859,
+          1.084377
+        ],
+        "average": 1.090404,
+        "variance": 0.000047,
+        "standard_deviation": 0.006829
+      },
+      {
+        "test_name": "nqueen",
+        "elapsed_times": [
+          3.559682,
+          3.559021,
+          3.55861,
+          3.559316,
+          3.558671
+        ],
+        "average": 3.55906,
+        "variance": 0,
+        "standard_deviation": 0.000449
+      },
+      {
+        "test_name": "sudoku",
+        "elapsed_times": [
+          2.670805,
+          2.671424,
+          2.670861,
+          2.67075,
+          2.676132
+        ],
+        "average": 2.671994,
+        "variance": 0.000005,
+        "standard_deviation": 0.002329
+      }
+    ]
+  },
+  {
+    "language": "fortran-gcc-14",
+    "tests": [
+      {
+        "test_name": "matmul",
+        "elapsed_times": [
+          1.633406,
+          1.659846,
+          1.623389,
+          1.613639,
+          1.622713
+        ],
+        "average": 1.630599,
+        "variance": 0.000316,
+        "standard_deviation": 0.017784
+      },
+      {
+        "test_name": "bedcov",
+        "elapsed_times": [
+          1.266268,
+          1.281422,
+          1.260953,
+          1.284452,
+          1.2616
+        ],
+        "average": 1.270939,
+        "variance": 0.000125,
+        "standard_deviation": 0.011194
+      },
+      {
+        "test_name": "nqueen",
+        "elapsed_times": [
+          4.400929,
+          4.400159,
+          4.40007,
+          4.400776,
+          4.40039
+        ],
+        "average": 4.400465,
+        "variance": 0,
+        "standard_deviation": 0.000377
+      },
+      {
+        "test_name": "sudoku",
+        "elapsed_times": [
+          3.117545,
+          3.11815,
+          3.117119,
+          3.117625,
+          3.118363
+        ],
+        "average": 3.11776,
+        "variance": 0,
+        "standard_deviation": 0.000498
+      }
+    ]
+  },
+  {
+    "language": "gjs-1.80",
+    "tests": [
+      {
+        "test_name": "matmul",
+        "elapsed_times": [
+          11.126762,
+          11.05536,
+          11.07976,
+          11.113597,
+          11.06912
+        ],
+        "average": 11.08892,
+        "variance": 0.000911,
+        "standard_deviation": 0.030179
+      },
+      {
+        "test_name": "bedcov",
+        "elapsed_times": [
+          9.154922,
+          9.116375,
+          9.065253,
+          9.145765,
+          9.256659
+        ],
+        "average": 9.147795,
+        "variance": 0.004927,
+        "standard_deviation": 0.07019
+      },
+      {
+        "test_name": "nqueen",
+        "elapsed_times": [
+          11.173796,
+          11.134825,
+          11.136851,
+          11.133204,
+          11.131138
+        ],
+        "average": 11.141963,
+        "variance": 0.000321,
+        "standard_deviation": 0.017919
+      },
+      {
+        "test_name": "sudoku",
+        "elapsed_times": [
+          17.84792,
+          18.167232,
+          18.171063,
+          17.817904,
+          17.802941
+        ],
+        "average": 17.961412,
+        "variance": 0.036226,
+        "standard_deviation": 0.190331
+      }
+    ]
+  },
+  {
+    "language": "go-1.25",
+    "tests": [
+      {
+        "test_name": "matmul",
+        "elapsed_times": [
+          3.142835,
+          3.073641,
+          3.187336,
+          3.194,
+          3.193946
+        ],
+        "average": 3.158352,
+        "variance": 0.002699,
+        "standard_deviation": 0.051948
+      },
+      {
+        "test_name": "bedcov",
+        "elapsed_times": [
+          1.417719,
+          1.417733,
+          1.419097,
+          1.418731,
+          1.419018
+        ],
+        "average": 1.41846,
+        "variance": 0,
+        "standard_deviation": 0.000683
+      },
+      {
+        "test_name": "nqueen",
+        "elapsed_times": [
+          4.175514,
+          4.17467,
+          4.174421,
+          4.176317,
+          4.174674
+        ],
+        "average": 4.175119,
+        "variance": 0.000001,
+        "standard_deviation": 0.000787
+      },
+      {
+        "test_name": "sudoku",
+        "elapsed_times": [
+          3.634777,
+          3.633638,
+          3.633952,
+          3.634319,
+          3.63343
+        ],
+        "average": 3.634023,
+        "variance": 0,
+        "standard_deviation": 0.000539
+      }
+    ]
+  },
+  {
+    "language": "java-21",
+    "tests": [
+      {
+        "test_name": "matmul",
+        "elapsed_times": [
+          3.304947,
+          3.274334,
+          3.289856,
+          3.283678,
+          3.26314
+        ],
+        "average": 3.283191,
+        "variance": 0.00025,
+        "standard_deviation": 0.015799
+      },
+      {
+        "test_name": "bedcov",
+        "elapsed_times": [
+          3.101631,
+          3.060712,
+          3.028717,
+          3.131186,
+          3.080098
+        ],
+        "average": 3.080469,
+        "variance": 0.001522,
+        "standard_deviation": 0.039015
+      },
+      {
+        "test_name": "nqueen",
+        "elapsed_times": [
+          3.83512,
+          3.834395,
+          3.83359,
+          3.995977,
+          3.829477
+        ],
+        "average": 3.865712,
+        "variance": 0.005308,
+        "standard_deviation": 0.072853
+      },
+      {
+        "test_name": "sudoku",
+        "elapsed_times": [
+          3.391196,
+          3.463742,
+          3.39691,
+          3.488393,
+          3.399583
+        ],
+        "average": 3.427965,
+        "variance": 0.002013,
+        "standard_deviation": 0.044871
+      }
+    ]
+  },
+  {
+    "language": "nodejs-22",
+    "tests": [
+      {
+        "test_name": "matmul",
+        "elapsed_times": [
+          6.412796,
+          6.394276,
+          6.400402,
+          6.394092,
+          6.39805
+        ],
+        "average": 6.399923,
+        "variance": 0.000059,
+        "standard_deviation": 0.00767
+      },
+      {
+        "test_name": "bedcov",
+        "elapsed_times": [
+          5.231789,
+          5.30494,
+          5.188235,
+          5.282744,
+          5.332337
+        ],
+        "average": 5.268009,
+        "variance": 0.003349,
+        "standard_deviation": 0.057868
+      },
+      {
+        "test_name": "nqueen",
+        "elapsed_times": [
+          6.655488,
+          6.654451,
+          6.65404,
+          6.653059,
+          6.654647
+        ],
+        "average": 6.654337,
+        "variance": 0.000001,
+        "standard_deviation": 0.000888
+      },
+      {
+        "test_name": "sudoku",
+        "elapsed_times": [
+          8.206191,
+          8.20608,
+          8.208285,
+          8.214049,
+          8.209179
+        ],
+        "average": 8.208757,
+        "variance": 0.000011,
+        "standard_deviation": 0.003246
+      }
+    ]
+  },
+  {
+    "language": "perl-5.40",
+    "tests": [
+      {
+        "test_name": "matmul",
+        "elapsed_times": [
+          272.628668,
+          272.90623,
+          272.342229,
+          273.248574,
+          272.712784
+        ],
+        "average": 272.767697,
+        "variance": 0.11345,
+        "standard_deviation": 0.336824
+      },
+      {
+        "test_name": "bedcov",
+        "elapsed_times": [
+          112.862916,
+          90.822868,
+          91.042343,
+          91.392629,
+          91.431724
+        ],
+        "average": 95.510496,
+        "variance": 94.159484,
+        "standard_deviation": 9.703581
+      },
+      {
+        "test_name": "nqueen",
+        "elapsed_times": [
+          269.539207,
+          270.059588,
+          270.014029,
+          271.636667,
+          270.086717
+        ],
+        "average": 270.267242,
+        "variance": 0.636297,
+        "standard_deviation": 0.797682
+      },
+      {
+        "test_name": "sudoku",
+        "elapsed_times": [
+          219.393922,
+          168.119877,
+          167.564877,
+          167.658508,
+          168.085434
+        ],
+        "average": 178.164524,
+        "variance": 531.268784,
+        "standard_deviation": 23.049269
+      }
+    ]
+  },
+  {
+    "language": "php-8.3",
+    "tests": [
+      {
+        "test_name": "matmul",
+        "elapsed_times": [
+          159.564978,
+          159.512967,
+          159.525921,
+          159.481408,
+          159.489948
+        ],
+        "average": 159.515044,
+        "variance": 0.001094,
+        "standard_deviation": 0.03308
+      },
+      {
+        "test_name": "bedcov",
+        "elapsed_times": [
+          44.385512,
+          43.709405,
+          44.90168,
+          43.893562,
+          44.629998
+        ],
+        "average": 44.304031,
+        "variance": 0.248036,
+        "standard_deviation": 0.498032
+      },
+      {
+        "test_name": "nqueen",
+        "elapsed_times": [
+          98.99495,
+          99.318937,
+          99.474779,
+          99.345936,
+          99.494057
+        ],
+        "average": 99.325732,
+        "variance": 0.040105,
+        "standard_deviation": 0.200262
+      },
+      {
+        "test_name": "sudoku",
+        "elapsed_times": [
+          106.750601,
+          107.033053,
+          108.17239,
+          107.160086,
+          106.90624
+        ],
+        "average": 107.204474,
+        "variance": 0.31579,
+        "standard_deviation": 0.561952
+      }
+    ]
+  },
+  {
+    "language": "python3.12",
+    "tests": [
+      {
+        "test_name": "matmul",
+        "elapsed_times": [
+          211.932072,
+          211.241265,
+          211.532999,
+          211.708951,
+          211.519274
+        ],
+        "average": 211.586912,
+        "variance": 0.065246,
+        "standard_deviation": 0.255432
+      },
+      {
+        "test_name": "bedcov",
+        "elapsed_times": [
+          96.991559,
+          96.657393,
+          95.617281,
+          94.616419,
+          94.440609
+        ],
+        "average": 95.664652,
+        "variance": 1.336384,
+        "standard_deviation": 1.156021
+      },
+      {
+        "test_name": "nqueen",
+        "elapsed_times": [
+          188.780233,
+          187.500413,
+          187.663598,
+          187.473054,
+          187.485264
+        ],
+        "average": 187.780512,
+        "variance": 0.318317,
+        "standard_deviation": 0.564196
+      },
+      {
+        "test_name": "sudoku",
+        "elapsed_times": [
+          90.405572,
+          90.016552,
+          90.125125,
+          90.030971,
+          89.984419
+        ],
+        "average": 90.112528,
+        "variance": 0.029577,
+        "standard_deviation": 0.17198
+      }
+    ]
+  },
+  {
+    "language": "ruby-3.3",
+    "tests": [
+      {
+        "test_name": "matmul",
+        "elapsed_times": [
+          285.51424,
+          285.453061,
+          285.491732,
+          285.45127,
+          285.450949
+        ],
+        "average": 285.47225,
+        "variance": 0.000851,
+        "standard_deviation": 0.029175
+      },
+      {
+        "test_name": "bedcov",
+        "elapsed_times": [
+          73.940281,
+          73.544066,
+          74.712109,
+          76.047599,
+          73.276846
+        ],
+        "average": 74.30418,
+        "variance": 1.242882,
+        "standard_deviation": 1.114846
+      },
+      {
+        "test_name": "nqueen",
+        "elapsed_times": [
+          179.287698,
+          178.940277,
+          179.087206,
+          179.252639,
+          179.004733
+        ],
+        "average": 179.114511,
+        "variance": 0.023057,
+        "standard_deviation": 0.151845
+      },
+      {
+        "test_name": "sudoku",
+        "elapsed_times": [
+          145.922828,
+          146.055759,
+          146.212994,
+          145.996124,
+          145.996667
+        ],
+        "average": 146.036874,
+        "variance": 0.011915,
+        "standard_deviation": 0.109154
+      }
+    ]
+  },
+  {
+    "language": "rust-1.98",
+    "tests": [
+      {
+        "test_name": "matmul",
+        "elapsed_times": [
+          1.774405,
+          1.79111,
+          1.798252,
+          1.842862,
+          1.761454
+        ],
+        "average": 1.793617,
+        "variance": 0.000964,
+        "standard_deviation": 0.03105
+      },
+      {
+        "test_name": "bedcov",
+        "elapsed_times": [
+          1.64096,
+          1.608643,
+          1.641769,
+          1.641003,
+          1.284204
+        ],
+        "average": 1.563316,
+        "variance": 0.024544,
+        "standard_deviation": 0.156666
+      },
+      {
+        "test_name": "nqueen",
+        "elapsed_times": [
+          3.969281,
+          3.970761,
+          3.970186,
+          3.9739,
+          3.970459
+        ],
+        "average": 3.970917,
+        "variance": 0.000003,
+        "standard_deviation": 0.001757
+      },
+      {
+        "test_name": "sudoku",
+        "elapsed_times": [
+          2.878959,
+          2.88135,
+          2.874424,
+          2.878999,
+          2.879562
+        ],
+        "average": 2.878659,
+        "variance": 0.000007,
+        "standard_deviation": 0.002559
+      }
+    ]
+  }
+]
